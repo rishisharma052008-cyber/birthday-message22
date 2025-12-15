@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Special Birthday Message</title>
+
+<!-- Google Fonts -->
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(135deg,#fcefee,#f7f4ff,#e8f0ff);
+  min-height:100vh;
+  overflow-x:hidden;
+  animation:fadeIn 1.2s ease-in-out;
+}
+
+@keyframes fadeIn{
+  from{opacity:0}
+  to{opacity:1}
+}
+
+/* floating stars */
+.stars span{
+  position:fixed;
+  top:-20px;
+  color:white;
+  font-size:14px;
+  opacity:0.6;
+  animation:fall linear infinite;
+  pointer-events:none;
+}
+
+@keyframes fall{
+  to{transform:translateY(120vh);}
+}
+
+/* card */
+.card{
+  max-width:750px;
+  margin:50px auto;
+  background:white;
+  padding:40px;
+  border-radius:22px;
+  box-shadow:0 8px 30px rgba(0,0,0,0.15);
+  animation:slideUp 1.2s ease;
+}
+
+@keyframes slideUp{
+  from{transform:translateY(40px);opacity:0}
+  to{transform:translateY(0);opacity:1}
+}
+
+h1{
+  text-align:center;
+  font-family:'Playfair Display',serif;
+  font-size:32px;
+  margin-bottom:10px;
+  text-shadow:0 0 12px #ffb6d9;
+}
+
+.date{
+  text-align:center;
+  font-size:18px;
+  margin-bottom:25px;
+  color:#666;
+  font-weight:500;
+}
+
+p{
+  font-size:17px;
+  line-height:1.8;
+  margin-bottom:18px;
+}
+
+.footer{
+  margin-top:30px;
+  text-align:center;
+  font-size:16px;
+  opacity:0.8;
+}
+</style>
+</head>
+
+<body>
+
+<!-- Background Music -->
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/audio/2023/03/28/audio_4c6e5e1c90.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Stars -->
+<div class="stars">
+  <span style="left:5%;animation-duration:10s">✦</span>
+  <span style="left:15%;animation-duration:14s">✧</span>
+  <span style="left:25%;animation-duration:12s">✦</span>
+  <span style="left:40%;animation-duration:16s">✧</span>
+  <span style="left:55%;animation-duration:11s">✦</span>
+  <span style="left:70%;animation-duration:15s">✧</span>
+  <span style="left:85%;animation-duration:13s">✦</span>
+</div>
+
+<!-- Card Content -->
+<div class="card">
+  <h1>🎂 22 December</h1>
+  <div class="date">A Special Birthday Message Built From Every Chapter of “He and She”</div>
+
+  <p>Happy Birthday 🎉🎂<br>
+  There are stories we read, stories we hear, and then there are stories we live — quietly, deeply, beautifully.</p>
+
+  <p>It began with a boy who walked through school hallways like a shadow — silent, thoughtful, unnoticed by most.</p>
+
+  <p>Then came her — bright, curious, full of warmth. A library. A second-last desk. A simple question that changed everything.</p>
+
+  <p>Two different worlds. One gentle connection. Slowly learning the rhythm of each other.</p>
+
+  <p>Years passed. Laughter, misunderstandings, distance, healing — yet the bond stayed.</p>
+
+  <p>Life reshaped them both. Louder confidence. Softer calm. Roles changed, understanding deepened.</p>
+
+  <p>Some connections don’t need labels. They simply exist — steady, rare, real.</p>
+
+  <p>And today is a reminder of how far this story has travelled, and how beautifully it still holds.</p>
+
+  <p>Happy Birthday once again 🎂🎊<br>
+  To the one who brought light into quiet spaces. ♾🤍</p>
+
+  <div class="footer">Made with ❤ for a very special person.</div>
+</div>
+
+</body>
+</html>
